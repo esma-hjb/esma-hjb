@@ -19,7 +19,7 @@
 
 Sen yazmazsan
 
-ben yazmazmasam
+ben yazmasam
 
 nasıl çıkar karanlık düşler aydınlığa
 
