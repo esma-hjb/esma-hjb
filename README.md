@@ -8,6 +8,11 @@
   <code>&gt; hem terminal hem kağıt yazarı_</code>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/esma-%C5%9Fahin-haj%C4%B1baba-0b0161353/"><img src="https://img.shields.io/badge/LINKEDIN-F472B6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://hakidergisi.com/profilim/"><img src="https://img.shields.io/badge/HAKI%20DERGISI-F472B6?style=for-the-badge&logo=bookstack&logoColor=white" /></a>
+</p>
+
 ---
 
 ### Hakkımda
@@ -15,21 +20,3 @@ Eğitim teknolojileri öğrencisiyim. Bir yanım terminalde kod yazıyor, bir ya
 
 ### Yazılarım
 📖 [Hakı Dergisi](https://hakidergisi.com/profilim/)
-
-### İletişim
-[LinkedIn](https://www.linkedin.com/in/esma-%C5%9Fahin-haj%C4%B1baba-0b0161353/) · [E-
-
-<!--
-**esma-hjb/esma-hjb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
