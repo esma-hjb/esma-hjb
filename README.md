@@ -17,7 +17,9 @@
 ---
  <img src="bolt.svg" height="22" /> Hakkımda
 
-Sen yazmazsam ben yazmazsam
+Sen yazmazsam 
+
+ben yazmazsam
 
 nasıl çıkar karanlık düşler aydınlığa
 
