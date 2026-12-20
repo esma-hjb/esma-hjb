@@ -17,7 +17,7 @@
 ---
  <img src="bolt.svg" height="22" /> Hakkımda
 
-Sen yazmazsam 
+Sen yazmazsan
 
 ben yazmazsam
 
