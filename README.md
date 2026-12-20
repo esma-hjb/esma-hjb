@@ -16,5 +16,6 @@
 
 ---
  <img src="bolt.svg" height="22" /> Hakkımda
-Eğitim teknolojileri öğrencisiyim. Bir yanım terminalde kod yazıyor, bir yanım kağıda kalem sürüyor. Yazılım, siber güvenlik ve yapay zekâ ile edebiyatı aynı masaya koymayı seviyorum.
+Sen yazmazsam ben yazmazsam
+nasıl çıkar karanlık düşler aydınlığa
 
