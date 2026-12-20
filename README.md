@@ -1,4 +1,4 @@
-<h1 align="center">Merhaba, ben Esma 👋</h1>
+<h2 align="center">Merhaba, ben Esma 👋</h2>
 
 <p align="center">
   Bursa Uludağ Üniversitesi · Bilgisayar ve Öğretim Teknolojileri Eğitimi
@@ -15,8 +15,8 @@
 
 ---
 
-### Hakkımda
+### <img src="bolt.svg" height="22" /> Hakkımda
 Eğitim teknolojileri öğrencisiyim. Bir yanım terminalde kod yazıyor, bir yanım kağıda kalem sürüyor. Yazılım, siber güvenlik ve yapay zekâ ile edebiyatı aynı masaya koymayı seviyorum.
 
-### Yazılarım
+### 👓 Yazılarım
 📖 [Hakı Dergisi](https://hakidergisi.com/profilim/)
