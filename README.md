@@ -15,7 +15,7 @@
 </p>
 
 ---
- <img src="bolt.svg" height="22" /> Hakkımda
+ <img src="bolt.svg" height="23" /> Hakkımda
 
 Sen yazmazsan
 
